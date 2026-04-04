@@ -9,4 +9,6 @@ add_executable(memory_hal_polymorphism
         driver/i2c_memory.c
         middleware/memory_hal.c
         middleware/memory_hal.h
+        linked_list/linked_list.c
+        linked_list/linked_list.h
 )
